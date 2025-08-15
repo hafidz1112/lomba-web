@@ -15,8 +15,9 @@ export default function Home() {
       <HeroSection />
       <StatsSection />
       <StudyProgram />
-      <ActivitySection />
+      
       <FacilitySection />
+      <ActivitySection />
       <CTA />
       <AfiliasiSection />
       <Footer03 />
